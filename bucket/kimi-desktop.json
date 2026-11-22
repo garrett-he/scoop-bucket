@@ -1,0 +1,58 @@
+{
+    "##": [
+        "Kimi desktop client (Moonshot AI), served from https://www.kimi.com/; the download page also lives at https://www.kimi.ai/zh-hans/products/download.",
+        "The page's Windows button is the moving alias https://appsupport.kimi.ai/api/app/pkg/latest/windows/download, which 302s to the versioned object https://kimi-img.moonshot.cn/app/download/windows/kimi_<version>.exe. HEAD on the alias returns HTTP 400 (Allow: GET), so checkver issues a GET with AllowAutoRedirect disabled and reads the Location header - the body is never downloaded.",
+        "The vendor's own electron-updater feed (resources/app-update.yml, provider generic) points at https://kimi-img.moonshot.cn/app/upgrade/ and publishes no latest.yml, version.json or checksum file. The only zero-download hash source is winget-pkgs MoonshotAI.Kimi, but at write time it still lagged the alias by one release (winget 3.2.27 while the alias already served 3.2.28), so autoupdate.hash is omitted on purpose and Excavator recomputes the SHA-256 after each version bump.",
+        "Both URL patterns for the same version serve identical bytes: for 3.2.28, .../app/download/windows/kimi_3.2.28.exe and winget's .../app/upgrade/Kimi-Setup-3.2.28.exe share Content-Length 444550648 and X-Tos-Hash-Crc64ecma 18235290542502066684 (ETags differ only because one object is stored as a multipart upload).",
+        "The installer is an NSIS-3 Unicode stub around $PLUGINSDIR\\app-64.7z; the installer script expands that inner archive into $dir and drops $PLUGINSDIR (including the vendor's kimi-app-running.ps1 process guard) and $R0\\Uninstall Kimi.exe. The unpacked layout is flat, with Kimi.exe at the root.",
+        "Only win32-x64 is published for Windows; the download page offers macOS Apple-silicon and Intel builds separately."
+    ],
+    "version": "3.2.28",
+    "description": "Kimi desktop assistant for chat, Kimi Work local folders, browser Agent and multi-agent tasks",
+    "homepage": "https://www.kimi.com/",
+    "license": "Proprietary",
+    "notes": [
+        "The NSIS stub ($PLUGINSDIR and 'Uninstall Kimi.exe') is dropped, so Scoop owns the uninstall.",
+        "Sign-in state, chats and local Work data live under \"$env:APPDATA\\Kimi\" / \"$env:LOCALAPPDATA\\Kimi\", and the electron-updater cache is named kimi-desktop-updater under \"$env:LOCALAPPDATA\", so nothing needs to be persisted.",
+        "The bundled updater stays enabled. An in-app update runs the vendor installer, which installs a per-user copy outside the Scoop app directory instead of replacing it; run 'scoop install kimi-desktop -f' afterwards to return to the packaged build.",
+        "The 424 MiB download unpacks to about 1.1 GB: resources\\app.asar alone is ~306 MiB and ships builtin skills, the webbridge extension and Node/uv runtimes under resources\\resources\\runtime."
+    ],
+    "url": "https://kimi-img.moonshot.cn/app/download/windows/kimi_3.2.28.exe#/dl.7z",
+    "hash": "68d70c748f3b227c0ec6bf75fd77704c639680f29148bcf0bea224f1117ab300",
+    "installer": {
+        "script": [
+            "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+            "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\" -Recurse -Force"
+        ]
+    },
+    "bin": [
+        [
+            "Kimi.exe",
+            "kimi-desktop"
+        ]
+    ],
+    "shortcuts": [
+        [
+            "Kimi.exe",
+            "Kimi"
+        ]
+    ],
+    "checkver": {
+        "script": [
+            "$ProgressPreference = 'SilentlyContinue'",
+            "$req = [System.Net.WebRequest]::Create('https://appsupport.kimi.ai/api/app/pkg/latest/windows/download')",
+            "$req.Method = 'GET'",
+            "$req.AllowAutoRedirect = $false",
+            "$req.UserAgent = 'Scoop/1.0'",
+            "$req.Timeout = 30000",
+            "$res = $req.GetResponse()",
+            "$loc = $res.Headers['Location']",
+            "$res.Close()",
+            "$loc"
+        ],
+        "regex": "kimi_(?<version>\\d+(?:\\.\\d+)+)\\.exe"
+    },
+    "autoupdate": {
+        "url": "https://kimi-img.moonshot.cn/app/download/windows/kimi_$version.exe#/dl.7z"
+    }
+}
