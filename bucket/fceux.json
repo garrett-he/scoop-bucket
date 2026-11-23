@@ -1,0 +1,75 @@
+{
+    "##": [
+        "The classic Win32 GUI builds are flat portable ZIPs: fceux.exe (32-bit) and fceux64.exe (64-bit) at the archive root, with bundled Lua/7z DLLs and no installer.",
+        "Upstream also publishes a larger win64-QtSDL build; this manifest ships the original Windows GUI that the vendor download page presents as the default.",
+        "The pinned hashes match both the locally computed SHA-256 of each ZIP and the sha256 digest on the GitHub release assets. autoupdate.hash is omitted so Excavator reads the asset digest directly.",
+        "Release tags are prefixed with 'fceux-' while asset filenames are not, so autoupdate.url uses fceux-$version for the tag path and $version for the filename; checkver needs an explicit regex because the default GitHub pattern captures the leading dash.",
+        "Win32 FCEUX resolves its base directory to the executable folder: it writes fceux.cfg there and saves battery files, states, snapshots, cheats, movies, tools and Lua scripts into subfolders of it. persist keeps that user data across upgrades."
+    ],
+    "version": "2.7.0",
+    "description": "A Nintendo Entertainment System (NES) emulator with debugging, Lua scripting and tool-assisted recording tools",
+    "homepage": "https://fceux.com/",
+    "license": "GPL-2.0",
+    "notes": [
+        "Configuration and emulator data (saves, save states, snapshots, cheats, movies) live beside the executable and survive Scoop upgrades.",
+        "The newer Qt/SDL GUI is published separately upstream as fceux-$version-win64-QtSDL.zip."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/TASEmulators/fceux/releases/download/fceux-2.7.0/fceux-2.7.0-win64.zip",
+            "hash": "f851d608fc21bc7d289d25ef92cb29ca6c96a21c3df28f82aab2a8328df1f9ff",
+            "bin": [
+                [
+                    "fceux64.exe",
+                    "fceux"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "fceux64.exe",
+                    "FCEUX"
+                ]
+            ]
+        },
+        "32bit": {
+            "url": "https://github.com/TASEmulators/fceux/releases/download/fceux-2.7.0/fceux-2.7.0-win32.zip",
+            "hash": "a8bb8bbc1cbd8b20f3433cc90b653d5809eb44f6e8c4d59812f2430cae193f34",
+            "bin": [
+                [
+                    "fceux.exe",
+                    "fceux"
+                ]
+            ],
+            "shortcuts": [
+                [
+                    "fceux.exe",
+                    "FCEUX"
+                ]
+            ]
+        }
+    },
+    "persist": [
+        "fceux.cfg",
+        "sav",
+        "fcs",
+        "snaps",
+        "cheats",
+        "movies",
+        "tools",
+        "luascripts"
+    ],
+    "checkver": {
+        "github": "https://api.github.com/repos/TASEmulators/fceux/releases/latest",
+        "regex": "fceux-(?<version>[\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/TASEmulators/fceux/releases/download/fceux-$version/fceux-$version-win64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/TASEmulators/fceux/releases/download/fceux-$version/fceux-$version-win32.zip"
+            }
+        }
+    }
+}
