@@ -1,5 +1,5 @@
 {
-    "version": "5.3.1.0",
+    "version": "5.3.4.0",
     "description": "ToDesk remote desktop client for Windows",
     "homepage": "https://www.todesk.com/download.html",
     "license": "Proprietary",
@@ -10,8 +10,8 @@
         "autoupdate.hash is omitted: the vendor publishes no checksum, so Excavator downloads the 150 MB installer."
     ],
     "notes": "Unpacked layout: the vendor setup normally registers services and virtual drivers, so some features may require elevation on first launch.",
-    "url": "https://dl.todesk.com/irrigation/ToDesk_5.3.1.0.exe#/dl.7z",
-    "hash": "bdb2dc5c6118f7228223547832a0a8cfec51c1a5e6840589430eb15c3b3c963a",
+    "url": "https://dl.todesk.com/irrigation/ToDesk_5.3.4.0.exe#/dl.7z",
+    "hash": "2984f304d853bbe6a03f27f44892ee753c51bf3df5f4590c5abaab3944371697",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\app64.7z\" \"$dir\" -Removal",
