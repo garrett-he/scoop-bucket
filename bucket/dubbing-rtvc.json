@@ -5,7 +5,7 @@
         "This is an Inno Setup 6.1 installer; innosetup=true unpacks it with innounp. Installer Run entries are not executed, so the bundled virtual audio drivers (DubbingAudio, DubbingAIAudio, AudioMirror) are left unregistered.",
         "The bundled updater in updater/DubbingLauncher.exe may update the app outside Scoop; reinstall with 'scoop install dubbing-rtvc -f' to return to the packaged files."
     ],
-    "version": "2.5.17",
+    "version": "2.5.18",
     "description": "Real-time AI voice changer with low latency and a large voice library (DubbingVC)",
     "homepage": "https://dubbing.tech/",
     "license": "Proprietary",
@@ -13,8 +13,8 @@
         "Scoop extracts the installer rather than running it: the virtual audio drivers under DubbingAudio, DubbingAIAudio and AudioMirror are not installed. Run their install.bat files as administrator if the app cannot select its virtual microphone.",
         "The bundled updater may replace files in the app directory outside Scoop."
     ],
-    "url": "https://dvi.dubbing.tech/version_assets/2026/11/10/DubbingVC_v2.5.17_11102314_C_Release_SetupSigned_Release.exe",
-    "hash": "d9c5533df9bd282ce610b2ab2d37b01cf4f5078fa21fdc8c43a3767989f874f8",
+    "url": "https://dvi.dubbing.tech/version_assets/2026/12/01/DubbingVC_v2.5.18_12011701_C_Release_Setup.exe",
+    "hash": "ea0cecfaedb1b7fdd20fe4d70d76c0de1f14a45b6ed7445ac24c3f70b92ce4ac",
     "innosetup": true,
     "bin": [
         [
