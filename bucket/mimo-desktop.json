@@ -7,7 +7,7 @@
         "Only win32-x64 is published for Windows.",
         "autoupdate.hash reads winget's InstallerSha256 from the same version folder, so a bump costs no 340 MiB download; the pinned hash equals both that value and the local SHA-256 of the 26.1113.130848 build."
     ],
-    "version": "26.1120.201429",
+    "version": "26.1201.11135",
     "description": "Xiaomi MiMo desktop client for writing, slides, spreadsheets, scheduled tasks and coding",
     "homepage": "https://mimo.xiaomimimo.com/desktop/",
     "license": "Proprietary",
@@ -17,8 +17,8 @@
         "The bundled updater stays enabled. An in-app update runs the vendor installer, which installs a per-user copy outside the Scoop app directory instead of replacing it; run 'scoop install mimo-desktop -f' afterwards to return to the packaged build.",
         "Because the installer is unpacked rather than executed, the xiaomi-mimo:// protocol handler the vendor registers is not created."
     ],
-    "url": "https://mimocode-cdn.xiaomimimo.com/mimocode/mimodesktop/XiaomiMiMo-26.1120.201429-x64-setup.exe#/dl.7z",
-    "hash": "ca5ee2c211eda8edd2a9771663a5e1915da0fc7aa0776addecfc04a8ba681e5b",
+    "url": "https://mimocode-cdn.xiaomimimo.com/mimocode/mimodesktop/XiaomiMiMo-26.1201.11135-x64-setup.exe#/dl.7z",
+    "hash": "81ad30493abad6389ecedcb08123e867fcbe9cbcf4b306393f405b807b2d158a",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
