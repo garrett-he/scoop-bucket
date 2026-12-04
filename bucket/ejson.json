@@ -1,5 +1,5 @@
 {
-    "version": "1.6.2",
+    "version": "1.7.0",
     "description": "Utility for managing a collection of encrypted secrets in source control",
     "homepage": "https://github.com/Shopify/ejson",
     "license": "MIT",
@@ -11,12 +11,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Shopify/ejson/releases/download/v1.6.2/ejson_1.6.2_windows_amd64.tar.gz",
-            "hash": "b3f606427fa3039573c3bfd72f6390cec2762a8329b57188e13c16ab87df3edc"
+            "url": "https://github.com/Shopify/ejson/releases/download/v1.7.0/ejson_1.7.0_windows_amd64.tar.gz",
+            "hash": "c23fc5edc0cac9375bc4b521ddf59d18932a6f95939f356f146a243bc452c1bd"
         },
         "arm64": {
-            "url": "https://github.com/Shopify/ejson/releases/download/v1.6.2/ejson_1.6.2_windows_arm64.tar.gz",
-            "hash": "1f09118b639fd936d504d897e21f24966cccb2f9bf07ac84b59af63a6dc9de89"
+            "url": "https://github.com/Shopify/ejson/releases/download/v1.7.0/ejson_1.7.0_windows_arm64.tar.gz",
+            "hash": "0195c505525e49ac089e96806e7cdc03739c2fa915c0739c144ff4482ffc5cf8"
         }
     },
     "bin": [
