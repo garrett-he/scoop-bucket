@@ -8,7 +8,7 @@
         "The NSIS payload keeps the whole client in redist_packages\\; the installer script merges it into $dir, where locales/, package/, resource/ and swiftshader/ already sit. That merged layout is what the client expects - extracting redist_packages as-is leaves the exe one level too deep.",
         "Only the x64 build is packaged; ..._32.exe is a separate artifact."
     ],
-    "version": "3.1.43.205627",
+    "version": "3.1.44.205670",
     "description": "Music streaming client (NetEase Cloud Music)",
     "homepage": "https://music.163.com/",
     "license": "Proprietary",
@@ -16,8 +16,8 @@
         "The installer stub (UnInstall.exe, $PLUGINSDIR) is dropped, so Scoop owns the uninstall.",
         "User data, cache and downloaded music live under \"$env:LOCALAPPDATA\\Netease\\CloudMusic\", so nothing needs to be persisted."
     ],
-    "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.43.205627_64.exe#/dl.7z",
-    "hash": "f8ce38219e97bab97f36cb1dcfdaf794bff404646e4928d5b4404a9bc248cbe1",
+    "url": "https://d8.music.126.net/dmusic2/NeteaseCloudMusic_Music_official_3.1.44.205670_64.exe#/dl.7z",
+    "hash": "33bca136782e4f442220f875df856cac06fba2031fbe741663da0d0a807cda03",
     "installer": {
         "script": [
             "Get-ChildItem -Path \"$dir\\redist_packages\" -Force | Move-Item -Destination $dir -Force",
