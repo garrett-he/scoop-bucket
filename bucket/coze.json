@@ -8,7 +8,7 @@
         "Only win32-x64 is published.",
         "autoupdate.hash reads the electron-updater latest.yml that sits next to the installer in the same version folder, decoding its base64 sha512, so refreshing the digest costs no 187 MiB download."
     ],
-    "version": "1.1.47",
+    "version": "1.1.52",
     "description": "AI agent workspace for coding, documents, slides and video projects",
     "homepage": "https://www.coze.cn/overview",
     "license": "Proprietary",
@@ -19,8 +19,8 @@
         "The 187 MiB download unpacks to a flat 600 MB directory that also carries app_shell_updater.exe and the vendor's app-shell upgrade helpers.",
         "The desktop client can hand tasks to local agents such as Claude Code or Codex CLI, so those have to be installed separately if you want that part of the feature set."
     ],
-    "url": "https://lf3-cdn-tos.bytegoofy.com/obj/tron-demo/7617773946401724698/546990253/1.1.47/win32-x64/Coze-v1.1.47-win32-x64.exe#/dl.7z",
-    "hash": "sha512:c3d088c9f77b96f5ffd81003fb6970c4fcb6f5781fdd573a390a5ebddeaf9b7ef16810833ec2122b9cb1c3d213abde8786273c07d6108eb147e2a161d18312e6",
+    "url": "https://lf3-cdn-tos.bytegoofy.com/obj/tron-demo/7617773946401724698/593258867/1.1.52/win32-x64/Coze-v1.1.52-win32-x64.exe#/dl.7z",
+    "hash": "sha512:f176ab94b1c11dd8d91d550393bb83d34552e8bd52b5aac0951253cdcb7f92999883d09e73aa6eb83c48fc26999bdb34c1037053bf22f6f25eaaabdf27f5f5d7",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
