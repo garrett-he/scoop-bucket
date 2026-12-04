@@ -6,7 +6,7 @@
         "The NSIS installer only wraps a single $_41_\\app.7z; the installer script expands it into $dir, which yields the flat layout the app shell expects, with \"直播伴侣.exe\" at the root.",
         "The app is x64 only; the 11.3.3 x86 build is the last 32-bit release and is a different version, so there is no 32bit architecture block."
     ],
-    "version": "13.3.5",
+    "version": "13.4.2",
     "description": "Douyin live streaming companion",
     "homepage": "https://streamingtool.douyin.com/",
     "license": "Proprietary",
@@ -18,8 +18,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://lf6-cdn-tos.douyinstatic.com/obj/venus/StreamingTool-13.3.5-x64.exe#/dl.7z",
-            "hash": "cd8c59735fad840bf6db33b6ea31527b46864bd5169d23e20d134e2132bf020d"
+            "url": "https://lf6-cdn-tos.douyinstatic.com/obj/venus/StreamingTool-13.4.2-x64.exe#/dl.7z",
+            "hash": "bb0342ece8da1ba3337d93e44e24ad54aae8a6161477715ddf7aa0c7bf81537b"
         }
     },
     "installer": {
