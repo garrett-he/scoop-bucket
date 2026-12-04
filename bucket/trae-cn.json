@@ -6,7 +6,7 @@
         "The 467 MiB Inno Setup installer is unpacked with innounp; the payload lives in the {code_GetDestDir} folder, so extract_dir selects it and the {app}\\tools installer helpers are dropped.",
         "The vendor publishes no checksums, so autoupdate.hash is omitted and Excavator downloads the installer to refresh the hash."
     ],
-    "version": "2.3.106768",
+    "version": "2.3.110868",
     "description": "AI-powered IDE from ByteDance, China edition",
     "homepage": "https://www.trae.cn/",
     "license": "Proprietary",
@@ -14,8 +14,8 @@
         "Settings and extensions live outside the install directory (product.json sets dataFolderName to \".trae-cn\"), so nothing is persisted by Scoop.",
         "The GUI executable is \"Trae CN.exe\"; the CLI wrapper is exposed as 'trae-cn'."
     ],
-    "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.106768/win32/TRAE_CN-Setup-x64.exe",
-    "hash": "765d4d5b4d5e4a201dec854af72233104c0baef0cb0ffbfd44fb0371347a6e0d",
+    "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.110868/win32/TRAE_CN-Setup-x64.exe",
+    "hash": "fa97912ff4452f627b02f1492585151784f3ce9f1002994b1c707ca9b8259a0d",
     "innosetup": true,
     "extract_dir": "{code_GetDestDir}",
     "bin": [
