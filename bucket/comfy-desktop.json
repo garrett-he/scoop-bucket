@@ -5,7 +5,7 @@
         "Both Windows NSIS installers wrap app-64.7z / app-arm64.7z with 'Comfy Desktop.exe' flat at the root. The outer stub, $PLUGINSDIR (including the VC redist bootstrapper) and $R0 uninstaller are removed so Scoop owns the install.",
         "autoupdate.hash reads the base64 SHA-512 published in latest.yml; Scoop converts it to hex and prefixes sha512:. The pinned hashes were verified against locally computed SHA-512 values."
     ],
-    "version": "1.2.1",
+    "version": "1.2.4",
     "description": "Run ComfyUI locally with a bundled Python runtime and GPU acceleration",
     "homepage": "https://comfy.org/download/",
     "license": "AGPL-3.0-or-later",
@@ -16,8 +16,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://dl.todesktop.com/241130tqe9q3y/builds/261121uldis3ube/windows/nsis/x64",
-            "hash": "sha512:4976c6413e9d90cc770d07b6ea9fac62894f9302d6f376f55c3856e8ac95880b12a6a6df104acf9deddf3d61f1d2a82eb6fc0d9bffeaae7f418800bee98b16f7",
+            "url": "https://dl.todesktop.com/241130tqe9q3y/builds/261204psfv9snyb/windows/nsis/x64",
+            "hash": "sha512:aa372a522dad9006ebe71bc2b712a6d6d092182d1ec3424b9c636fe6a7a4e31fbb4c18b4278e228933e6a5a295e891ef74c154d4af29b8d47332ef95f476a652",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
@@ -26,8 +26,8 @@
             }
         },
         "arm64": {
-            "url": "https://dl.todesktop.com/241130tqe9q3y/builds/261121uldis3ube/windows/nsis/arm64",
-            "hash": "sha512:3fd2df7df1cdd9af50fdc03a5640ad74707860485321f0ddff85ff46d210865ecca9ad0c8a196cd1c681ca150f59cc3bd06477f02ea43bdad5a3de09811c5e5e",
+            "url": "https://dl.todesktop.com/241130tqe9q3y/builds/261204psfv9snyb/windows/nsis/arm64",
+            "hash": "sha512:250089066adf5c68e10b4901947132acbbcab75488a43dea86bc83df1b3c3845ebd54898a618a9bc5a7196fc9192c4040887ed8f83bfb832219656602cc0dfec",
             "installer": {
                 "script": [
                     "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-arm64.7z\" \"$dir\"",
