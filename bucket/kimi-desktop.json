@@ -7,7 +7,7 @@
         "The installer is an NSIS-3 Unicode stub around $PLUGINSDIR\\app-64.7z; the installer script expands that inner archive into $dir and drops $PLUGINSDIR (including the vendor's kimi-app-running.ps1 process guard) and $R0\\Uninstall Kimi.exe. The unpacked layout is flat, with Kimi.exe at the root.",
         "Only win32-x64 is published for Windows; the download page offers macOS Apple-silicon and Intel builds separately."
     ],
-    "version": "3.2.28",
+    "version": "3.2.31",
     "description": "Kimi desktop assistant for chat, Kimi Work local folders, browser Agent and multi-agent tasks",
     "homepage": "https://www.kimi.com/",
     "license": "Proprietary",
@@ -17,8 +17,8 @@
         "The bundled updater stays enabled. An in-app update runs the vendor installer, which installs a per-user copy outside the Scoop app directory instead of replacing it; run 'scoop install kimi-desktop -f' afterwards to return to the packaged build.",
         "The 424 MiB download unpacks to about 1.1 GB: resources\\app.asar alone is ~306 MiB and ships builtin skills, the webbridge extension and Node/uv runtimes under resources\\resources\\runtime."
     ],
-    "url": "https://kimi-img.moonshot.cn/app/download/windows/kimi_3.2.28.exe#/dl.7z",
-    "hash": "68d70c748f3b227c0ec6bf75fd77704c639680f29148bcf0bea224f1117ab300",
+    "url": "https://kimi-img.moonshot.cn/app/download/windows/kimi_3.2.31.exe#/dl.7z",
+    "hash": "265034bcee13d2e409e3fb3e6c3d4e121fc5345885062875c7b0db2668eeb875",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
