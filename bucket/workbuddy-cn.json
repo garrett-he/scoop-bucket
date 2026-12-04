@@ -1,5 +1,5 @@
 {
-    "version": "5.11.3.43806934",
+    "version": "5.12.3.45538627",
     "description": "Full-scenario AI workbench from Tencent (China edition)",
     "homepage": "https://www.workbuddy.cn/",
     "license": {
@@ -13,8 +13,8 @@
         "The unpacked layout is flat and the main executable is WorkBuddy.exe.",
         "autoupdate.hash reads sha256hash from the same JSON endpoint, so Excavator never downloads the 430 MB installer to refresh the hash."
     ],
-    "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.11.3.43806934-ecace0f7.exe#/dl.7z",
-    "hash": "2fd40059eea2f9a2d641c675a66f2476d71b49d9eb32f19db8c318768133b56b",
+    "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.12.3.45538627-ecf7b820.exe#/dl.7z",
+    "hash": "490454c9449a89bc65c183e782145d745a498bea862f5fd9c704a5d6795de160",
     "installer": {
         "script": [
             "Get-Item \"$dir\\`$PLUGINSDIR\\app*.7z\" | Select-Object -First 1 | Expand-7zipArchive -DestinationPath $dir -Removal",
