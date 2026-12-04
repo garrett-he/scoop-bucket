@@ -6,7 +6,7 @@
         "The NSIS installer embeds the app as $PLUGINSDIR\\app-64.7z; the installer script expands it into $dir, which produces the flat Electron layout with DuMate.exe at the root.",
         "The bundled electron-updater stays enabled and points at the same feed, so the app may update itself outside Scoop."
     ],
-    "version": "1.0.97",
+    "version": "1.0.100",
     "description": "AI assistant that automates cross-app and cross-file office tasks (Baidu DuMate)",
     "homepage": "https://www.dumate.cn/",
     "license": "Proprietary",
@@ -15,8 +15,8 @@
         "User data is written outside the app directory, so nothing needs to be persisted.",
         "Run 'scoop install dumate -f' to return to the packaged version after an in-app update."
     ],
-    "url": "https://dumate-app-public.cdn.bcebos.com/release-info/artifacts-update/DuMate-Setup-1.0.97-x64.exe#/dl.7z",
-    "hash": "a29884e3aabce70233b468f9469c092e3ed2b09f9019a93d91b0ab9650f8e46b",
+    "url": "https://dumate-app-public.cdn.bcebos.com/release-info/artifacts-update/DuMate-Setup-1.0.100-x64.exe#/dl.7z",
+    "hash": "8cd84b4fd8126109d93456b927643bb26f7e0fff315723a7d90934eb091fe581",
     "installer": {
         "script": [
             "Get-Item \"$dir\\`$PLUGINSDIR\\app*.7z\" | Select-Object -First 1 | Expand-7zipArchive -DestinationPath $dir -Removal",
