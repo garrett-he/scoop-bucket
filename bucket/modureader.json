@@ -1,5 +1,5 @@
 {
-    "version": "1.3.13",
+    "version": "1.3.14",
     "description": "Modu (默读) is a cross-platform e-book and PDF reader with AI-assisted translation, built with Flutter",
     "homepage": "https://github.com/sobranie2406/modureader",
     "license": "GPL-3.0-or-later",
@@ -13,12 +13,12 @@
     "notes": "Requires the Microsoft Edge WebView2 Runtime. The Windows build is not Authenticode-signed, so verify the published SHA-256 before trusting it.",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sobranie2406/modureader/releases/download/v1.3.13/Modu-1.3.13-windows-x64-setup.exe",
-            "hash": "9bf2c40efb30e68f19eb55794f59aaa63e402dbc858fb09dbed6bd5305751f87"
+            "url": "https://github.com/sobranie2406/modureader/releases/download/v1.3.14/Modu-1.3.14-windows-x64-setup.exe",
+            "hash": "d0444373c1f2b9c34b04b6ce6ed956256b3b66d769d77101674a0c15743946b0"
         },
         "arm64": {
-            "url": "https://github.com/sobranie2406/modureader/releases/download/v1.3.13/Modu-1.3.13-windows-arm64-setup.exe",
-            "hash": "1f3fc45a58067a1bf31ed73a906f36fff04270c661d4b7a128b904eb6f1d8bf1"
+            "url": "https://github.com/sobranie2406/modureader/releases/download/v1.3.14/Modu-1.3.14-windows-arm64-setup.exe",
+            "hash": "b4cd2c95f50d66a7fe268d927afa338c98d966c93859352477ad532a88cf6d93"
         }
     },
     "innosetup": true,
