@@ -7,7 +7,7 @@
         "autoupdate.hash reads sha256hash from the same JSON endpoint, so Excavator never downloads the installer to refresh the hash.",
         "Electron links the C runtime statically and the payload ships no vcredist DLLs, so there is no dependency to declare."
     ],
-    "version": "4.12.4.43368774",
+    "version": "5.0.0.45707234",
     "description": "AI code editor from Tencent Cloud, China edition",
     "homepage": "https://www.codebuddy.cn/",
     "license": {
@@ -19,8 +19,8 @@
         "Settings and extensions live in %APPDATA%\\.codebuddycn, so nothing is persisted by Scoop.",
         "The inno_updater helper is not installed with the package, so in-app updates fail by design; upgrade through Scoop instead."
     ],
-    "url": "https://download.codebuddy.cn/aiide/win32-x64-user/CodeBuddy-win32-x64-user-4.12.4.43368774-62ef1801-cn.exe",
-    "hash": "849dc688336da8d79f12faef59fedc12a29935ecd922bdadb53e7591b4c9e3c9",
+    "url": "https://download.codebuddy.cn/aiide/win32-x64-user/CodeBuddy-win32-x64-user-5.0.0.45707234-80058dbc-cn.exe",
+    "hash": "7736a274c8a79be526dd629680a1210a05a1ad64d8a8f4b0b0985d5577883706",
     "innosetup": true,
     "extract_dir": "{code_GetDestDir}",
     "bin": [
