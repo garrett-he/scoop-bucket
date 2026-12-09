@@ -7,13 +7,13 @@
         "Tauri resolves app data to %APPDATA%\\com.garrett.markdown-zen and WebView2 keeps its profile under %LOCALAPPDATA%, both outside the app directory, so nothing needs persisting.",
         "The binary hosts the UI in WebView2, which ships with Windows 10 and 11, so no dependency is declared."
     ],
-    "version": "0.1.0",
+    "version": "0.2.0",
     "description": "Read-only Markdown viewer with GFM, KaTeX maths and Mermaid diagrams",
     "homepage": "https://github.com/garrett-he/markdown-zen",
     "license": "MIT",
     "notes": "The build is unsigned, so SmartScreen shows \"Windows protected your PC\" on the first launch: click More info, then Run anyway.",
-    "url": "https://github.com/garrett-he/markdown-zen/releases/download/v0.1.0/markdown-zen-0.1.0-win_x64.exe#/markdown-zen.exe",
-    "hash": "3b9e6ab0ef91580ef0987af356967a2ff1ac0d0d5da53f8973c61979a6ffcd8d",
+    "url": "https://github.com/garrett-he/markdown-zen/releases/download/v0.2.0/markdown-zen-0.2.0-win_x64.exe#/markdown-zen.exe",
+    "hash": "088e8a85fad34a9952b0f82c56a0b47562957b908b69dcf3e5290d022232fad8",
     "bin": [
         [
             "markdown-zen.exe",
