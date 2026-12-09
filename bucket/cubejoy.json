@@ -6,13 +6,13 @@
         "The vendor publishes no checksum, so autoupdate.hash is omitted and Scoop recomputes SHA-256 by downloading the ZIP on version bumps.",
         "Login state and settings are written under %LOCALAPPDATA%\\Cube and Electron's userData under %APPDATA%, not into the app directory, so no persist entry is needed."
     ],
-    "version": "4.1.2.1",
+    "version": "4.0.0.1",
     "description": "Cube Game platform client for buying, downloading and launching PC games",
     "homepage": "https://www.cubejoy.com/",
     "license": "Proprietary",
     "notes": "Requires Windows 7 64-bit or later. Game files and account data live outside the Scoop app directory.",
-    "url": "https://download.cubejoy.com/app/4.1.2.1/cube_cn_v4.1.2.1.zip",
-    "hash": "b512a99f32b5e5338b7896ee4a2324b8da18a94ff1d9743151e02e929152372e",
+    "url": "https://download.cubejoy.com/app/4.0.0.1/cube_cn_v4.0.0.1.zip",
+    "hash": "f194f884d8b97a00266e4cf5fb073e1d8c664938851ac3c7fd9556c2e96713f9",
     "bin": [
         [
             "Cube.exe",
