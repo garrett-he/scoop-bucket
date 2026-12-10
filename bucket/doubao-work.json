@@ -7,7 +7,7 @@
         "checkver reads the vendor's own upgrade-check endpoint. data.version is the minimum supported build (1.49.10, with a 'please upgrade' notice), data.newest_version is the build actually published under doubao_pc/.",
         "The CDN publishes no checksum, so autoupdate.hash is omitted and Excavator recomputes the SHA-256 from the download."
     ],
-    "version": "2.38.20",
+    "version": "2.39.20",
     "description": "Doubao Work desktop client, ByteDance's AI assistant for research, writing, data work and app building",
     "homepage": "https://www.doubao.com/work",
     "license": {
@@ -20,8 +20,8 @@
         "Because the vendor installer is not run, there is no doubao:// protocol handler, Explorer context menu or autostart entry. Launch the app once from the shortcut if you want its own startup registration.",
         "The bundled updater (update.exe) and the launcher in launcher\\ are left in place, but an in-app update rewrites files inside the Scoop app directory; decline it and run 'scoop update doubao-work' instead."
     ],
-    "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.38.20/Doubao_installer_2.38.20.exe#/dl.7z",
-    "hash": "0864433c2c700d4c8aeab36a1880736559aa949f6d7af67d8b76263f214be724",
+    "url": "https://lf-flow-web-cdn.doubao.com/obj/flow-doubao/doubao_pc/2.39.20/Doubao_installer_2.39.20.exe#/dl.7z",
+    "hash": "782f3e3121f1f30127339ef39838f84254031766a078cc36a6d67eba49945b6d",
     "installer": {
         "script": [
             "$payload = Get-ChildItem \"$dir\\*~\" -Force | Select-Object -First 1",
