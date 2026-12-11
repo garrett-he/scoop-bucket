@@ -8,7 +8,7 @@
         "checkver reads latest.yml, which the vendor regenerates on every release and serves with 'Cache-Control: max-age=0'.",
         "autoupdate.hash pulls the base64 sha512 out of latest.yml through the $base64 template; Scoop decodes it to hex, and the decoded value matches the local SHA-512 of Setup.exe. Because the feed only publishes SHA-512, an auto-updated manifest carries a 'sha512:' digest while this initial one keeps the usual SHA-256."
     ],
-    "version": "2.0.1",
+    "version": "2.0.2",
     "description": "AI coding desktop client with local project spaces, skills and MCP app connections",
     "homepage": "https://agnes-ai.com/agnescode",
     "license": "Proprietary",
@@ -19,7 +19,7 @@
         "The download is 444 MiB and unpacks to about 1.7 GB, because resources\\bin carries its own Node, uv and the agnesd daemon."
     ],
     "url": "https://cos-agnes-code.agnes-ai.cn/release/latest/AgnesCode-Setup.exe#/dl.7z",
-    "hash": "sha512:86715aa8bbde97bc9e0ee54a1f5a85b50c2d736737a0838c28da6d0b75ea1f8c07a343cdebef6cfb11052c7dcc8159dac365fe70f05b201c1b0eb51a28b65084",
+    "hash": "sha512:a6ade6765085911e3e70ba0b3ead87671a663c359ad04d4a489414eec67e78d6792fd3c4eb6d39f0273f143237e6f452b1602199a278cf9bfa809df3a643bdff",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
