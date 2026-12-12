@@ -8,7 +8,7 @@
         "Only win-x64 is published for Windows; the downloads page lists the ARM64 build as 'coming soon' and the release carries no such asset.",
         "checkver uses the GitHub API, which returns tag_name v1.2.23 for the version group. autoupdate.hash is omitted on purpose, so Scoop reads the sha256 digest that the same API publishes for each asset."
     ],
-    "version": "2.0.2",
+    "version": "2.0.3",
     "description": "Agentic design canvas for building interfaces with AI agents",
     "homepage": "https://www.pen.dev/",
     "license": "Proprietary",
@@ -18,8 +18,8 @@
         "The bundled electron-updater stays enabled and pulls builds from highagency/pen-desktop-releases. An in-app update runs the vendor installer, which installs a per-user copy outside the Scoop app directory instead of replacing it; run 'scoop install pen -f' afterwards to return to the packaged build.",
         "The 428 MiB download unpacks to about 1.5 GB, because resources\\app.asar.unpacked bundles the Claude Agent SDK, the OpenAI Codex CLI, Cursor tooling and a local MCP server for agent connections."
     ],
-    "url": "https://github.com/highagency/pen-desktop-releases/releases/download/v2.0.2/Pen-2.0.2-win-x64.exe#/dl.7z",
-    "hash": "46964ed164db7c75f9db790ef285bc12d53896452d567cc18a8977c629c3f058",
+    "url": "https://github.com/highagency/pen-desktop-releases/releases/download/v2.0.3/Pen-2.0.3-win-x64.exe#/dl.7z",
+    "hash": "b4f13036111262274ebabf905abce3982fa7a55bbc9ba11d58dfe8b466456140",
     "installer": {
         "script": [
             "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
