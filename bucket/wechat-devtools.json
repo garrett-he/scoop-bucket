@@ -7,7 +7,7 @@
         "Only Windows x64 is built for the 2.02 Electron line; the 1.06 line still shipped an ia32 installer, so there is no 32bit architecture here.",
         "The vendor publishes no checksum, so autoupdate.hash is omitted and Excavator recomputes the SHA-256 from the download."
     ],
-    "version": "2.02.2609250",
+    "version": "2.02.2612010",
     "description": "Official WeChat Mini Program IDE for developing, previewing and uploading Mini Programs and Mini Games",
     "homepage": "https://developers.weixin.qq.com/miniprogram/dev/devtools/download.html",
     "license": "Proprietary",
@@ -16,8 +16,8 @@
         "Login state, projects and the compiler cache live under %LOCALAPPDATA%\\微信开发者工具, so nothing is persisted by Scoop.",
         "The IDE ships its own updater and will offer to restart into a newer build. Decline it and run 'scoop update wechat-devtools' instead, otherwise the vendor installer replaces files inside the Scoop app directory."
     ],
-    "url": "https://servicewechat.com/wxa-dev-logic/download_redirect?type=x64&from=mpwiki&download_version=2022609250&version_type=1#/dl.7z",
-    "hash": "6af4acb487883f4335206171e13b9b42a27ba2b8434ee3fe83a5f43d5d49f9b8",
+    "url": "https://servicewechat.com/wxa-dev-logic/download_redirect?type=x64&from=mpwiki&download_version=2022612010&version_type=1#/dl.7z",
+    "hash": "f4d0957195f213b0e1c3fc39e7614fa7eda9cab2069b3300b69f702e88664465",
     "installer": {
         "script": "Remove-Item \"$dir\\`$PLUGINSDIR\" -Recurse -Force"
     },
