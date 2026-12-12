@@ -1,5 +1,5 @@
 {
-    "version": "1.0.2.9",
+    "version": "1.0.3.0",
     "description": "Universal real-time audio router with a 680 x 680 point routing matrix across ASIO, WDM/MME, VAIO virtual devices and VBAN",
     "homepage": "https://vb-audio.com/Matrix/",
     "license": {
@@ -19,8 +19,8 @@
         "The setup installs the router application, the VAIO virtual audio drivers and Start Menu shortcuts, and registers a Programs and Features entry of its own.",
         "Before 'scoop uninstall', run the same script and click Remove, then reboot, otherwise the application and drivers stay on the system."
     ],
-    "url": "https://download.vb-audio.com/Download_Mixer/VBAudioMatrix_Setup_v1029.zip",
-    "hash": "068f38f5e5f83b6679d9bdd2c5e1bcef456711fd0224e2b0c57379ee73ce3479",
+    "url": "https://download.vb-audio.com/Download_Mixer/VBAudioMatrix_Setup_v1030.zip",
+    "hash": "302b31c7a06275d85846c72bcc38aad41c1c29a4f6173292cb9d48ed3dfc6ee4",
     "installer": {
         "script": [
             "$script = @'",
