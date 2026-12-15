@@ -11,7 +11,7 @@
         "The #/dl.exe fragment only renames the cached download: without it Scoop would save the response as file_redirect.fcg and then try to execute that name. The file is a plain PE, so Invoke-Extraction leaves it alone and Invoke-Installer runs it.",
         "No checksum is published, so autoupdate.hash is omitted and Excavator downloads the full 113 MB setup to refresh the hash."
     ],
-    "version": "22.8.2",
+    "version": "22.9.2",
     "description": "QQ Music (QQ音乐) desktop music streaming client",
     "homepage": "https://y.qq.com/",
     "license": {
@@ -23,8 +23,8 @@
         "Cache, downloads and settings live in %APPDATA%\\Tencent\\QQMusic, so nothing needs to be persisted.",
         "The bundled updater (QQMusicUp.exe) can replace files inside the app directory; decline its update prompt and run 'scoop update qqmusic' instead."
     ],
-    "url": "https://c.y.qq.com/cgi-bin/file_redirect.fcg?bid=dldir&file=ecosfile%2Fmusic_clntupate%2Fpc%2Fother%2FQQMusic_Setup_2282.exe&sign=1-504f473ea8b142fb16fe8b22379078ee8f00791cca32ee50200aaa06324365a8-6afaa6ec#/dl.exe",
-    "hash": "da2ef1b74729bfffc9789c6b6151578ff7dee7643ca1605eea855764535ef078",
+    "url": "https://c.y.qq.com/cgi-bin/file_redirect.fcg?bid=dldir&file=ecosfile%2Fmusic_clntupate%2Fpc%2Fother%2FQQMusic_Setup_2292.exe&sign=1-ffb436e4dc4ee2ddcd1df0e801a4d70d469834982350a8c7f8ac75cbe6cb642f-6b211c4e#/dl.exe",
+    "hash": "d6ec5a49878c42693048f9d6f84dd537025e06027f2d420a422070faeab0bd0c",
     "installer": {
         "args": [
             "silence=1",
