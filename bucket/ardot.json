@@ -1,5 +1,5 @@
 {
-    "version": "2.35.8",
+    "version": "2.36.15",
     "description": "AI-powered collaborative design tool from Tencent",
     "homepage": "https://ardot.tencent.com/",
     "license": "Proprietary",
@@ -12,8 +12,8 @@
         "The installer normally registers ArdotBridge and the font helper as Run keys; extraction skips those and Ardot.exe launches both helpers itself by relative path."
     ],
     "notes": "A bundled WinSparkle updater checks the vendor appcast on launch. Let Scoop own upgrades with 'scoop update ardot'; an in-app update would run the Inno installer into its own location and break this package.",
-    "url": "https://static.d.gtimg.com/windows/x86_64/Ardot_Setup_2.35.8_x86_64.exe",
-    "hash": "d7f6b1029c0b8740edbcd99d85075820e6d7eb8392df482dfc780a89fbb41aef",
+    "url": "https://static.d.gtimg.com/windows/x86_64/Ardot_Setup_2.36.15_x86_64.exe",
+    "hash": "cb2a6454110609086d6a9df86610a4140a4b407dd4a7f3f1dd52a0305a7e90da",
     "innosetup": true,
     "bin": [
         [
