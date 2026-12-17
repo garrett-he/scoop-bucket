@@ -6,13 +6,13 @@
         "The find regex anchors on $basename so it cannot pick the md5 of the .exe, .msi or a different platform's archive from the same file.",
         "bin must be the nested [[exe, alias]] form. A flat two-string array makes Scoop create two shims: 'DbSchema' (correct) and 'dbschema' (whose target resolves to the just-created shim itself), producing 'Overwriting shim' and a broken dbschema.shim that points back into ~\\scoop\\shims."
     ],
-    "version": "10.7.0",
+    "version": "10.7.1",
     "description": "Visual database designer and manager with schema diagrams, SQL editor and data tools",
     "homepage": "https://dbschema.com",
     "license": "Proprietary",
     "notes": "DbSchema is commercial software and requires a license after the trial period.",
-    "url": "https://dbschema.com/download/dbschema_windows_10_7_0.zip",
-    "hash": "md5:ce707bae1a962e91e9c3f2457bbd4a01",
+    "url": "https://dbschema.com/download/dbschema_windows_10_7_1.zip",
+    "hash": "md5:3e8afdea0e7b6037914905378ae75e10",
     "extract_dir": "DbSchema",
     "bin": [
         [
