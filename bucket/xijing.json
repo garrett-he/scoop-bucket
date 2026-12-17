@@ -7,7 +7,7 @@
         "The NSIS installer is a plain payload (no embedded app-*.7z): the Flutter app already sits at the archive root with Xijing.exe, its plugin DLLs and data\\ beside it. Only $PLUGINSDIR and Uninstall.exe are dropped.",
         "Xijing.exe imports msvcp140.dll/vcruntime140.dll and the installer ships VcRedistInstaller.exe instead of the runtime itself, so the 2015-2022 redistributable is a declared dependency."
     ],
-    "version": "1.3.2",
+    "version": "1.3.3",
     "description": "Voice role-play and dubbing community client",
     "homepage": "https://www.aipiaxi.com/",
     "license": "Proprietary",
@@ -17,8 +17,8 @@
         "User data, cache and logs are written under %APPDATA% and %LOCALAPPDATA%, so nothing needs to be persisted.",
         "The bundled updater stays enabled and may prompt to update outside Scoop; run 'scoop install xijing -f' to return to the packaged build."
     ],
-    "url": "https://static.aipiaxi.com/app/pc-new/windows/stable/Xijing-Setup-1.3.2.exe#/dl.7z",
-    "hash": "bfee0bdefc6eb457026427256a8f3a4185bdde71c12ccd4b1b7194b0d31eac0d",
+    "url": "https://static.aipiaxi.com/app/pc-new/windows/stable/Xijing-Setup-1.3.3.exe#/dl.7z",
+    "hash": "8bd74e05e3ce4e5b55e19e68f0ec13ba8c0e91ec74480f622dcc944e0f6a6f13",
     "installer": {
         "script": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall.exe\" -Force -Recurse -ErrorAction Ignore"
     },
