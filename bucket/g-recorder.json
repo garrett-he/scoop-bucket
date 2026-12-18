@@ -1,5 +1,5 @@
 {
-    "version": "1.5.4",
+    "version": "1.5.5",
     "description": "AI-assisted voice and audiobook recording studio (呱呱有声录音宝)",
     "homepage": "https://gstudios.com.cn/recording",
     "license": "Proprietary",
@@ -12,8 +12,8 @@
         "The version folder and setup exe name both embed the version, so installer.script locates them with wildcards instead of hardcoding 1.5.4."
     ],
     "notes": "The JPG usage guides shipped inside the vendor ZIP are not installed; only the recorder application is.",
-    "url": "https://gstudios.ks3-cn-beijing.ksyuncs.com/%E3%80%90win%E3%80%91%E5%91%B1%E5%91%B1%E6%9C%89%E5%A3%B0%E5%BD%95%E9%9F%B3%E5%AE%9DV1.5.4.zip",
-    "hash": "df693e6577aca7b099d95e78b0cb9ef4033084b1537599c935e42e2a51adf916",
+    "url": "https://gstudios.ks3-cn-beijing.ksyuncs.com/%E3%80%90win%E3%80%91%E5%91%B1%E5%91%B1%E6%9C%89%E5%A3%B0%E5%BD%95%E9%9F%B3%E5%AE%9DV1.5.5.zip",
+    "hash": "fe0b893fb45f196295cf9d89d1fba0de788c61e48989e135f0373f7c55054a64",
     "installer": {
         "script": [
             "$setup = Get-ChildItem -Path $dir -Recurse -Filter '*setup*.exe' | Select-Object -First 1",
